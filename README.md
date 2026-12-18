@@ -2,7 +2,7 @@
 
 Портативный HTTP-клиент для Windows x64. Отправляйте запросы, проверяйте ответы и запускайте коллекции тестов. Для работы не нужен аккаунт Postman.
 
-**[Скачать последнюю стабильную версию](https://github.com/ialexbond/RustMan-Updates/releases/latest)** · [История версий](https://github.com/ialexbond/RustMan-Updates/releases)
+**[Скачать последнюю стабильную версию](https://github.com/ialexbond/RustMan/releases/latest)** · [История версий](https://github.com/ialexbond/RustMan/releases)
 
 ## Первый запуск
 
